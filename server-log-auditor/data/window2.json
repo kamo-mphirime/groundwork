@@ -1,0 +1,82 @@
+[
+  {
+    "id": "evt-201",
+    "timestamp": "2027-01-12T09:00:10Z",
+    "service": "billing",
+    "level": "ERROR",
+    "status": 502,
+    "userId": "u_bob",
+    "latencyMs": 1600,
+    "message": "Payment gateway timeout"
+  },
+  {
+    "id": "evt-202",
+    "timestamp": "2027-01-12T09:01:44Z",
+    "service": "auth",
+    "level": "INFO",
+    "status": 200,
+    "userId": "u_cara",
+    "latencyMs": 140,
+    "message": "Login succeeded"
+  },
+  {
+    "id": "evt-203",
+    "timestamp": "2027-01-12T09:02:31Z",
+    "service": "storage",
+    "level": "ERROR",
+    "status": 500,
+    "userId": "u_fay",
+    "latencyMs": 1250,
+    "message": "Disk quota check failed"
+  },
+  {
+    "id": "evt-204",
+    "timestamp": "2027-01-12T09:03:18Z",
+    "service": "search",
+    "level": "WARN",
+    "status": 503,
+    "userId": "u_gina",
+    "latencyMs": 950,
+    "message": "Index shard restarting"
+  },
+  {
+    "id": "evt-205",
+    "timestamp": "2027-01-12T09:04:05Z",
+    "service": "billing",
+    "level": "ERROR",
+    "status": 500,
+    "userId": "sre_kamo",
+    "latencyMs": 1020,
+    "message": "Manual probe failed"
+  },
+  {
+    "id": "evt-206",
+    "timestamp": "2027-01-12T09:05:55Z",
+    "service": "search",
+    "level": "INFO",
+    "status": 200,
+    "userId": "u_dan",
+    "latencyMs": 110,
+    "message": "Search query completed"
+  },
+  {
+    "id": "evt-207",
+    "timestamp": "2027-01-12T09:06:12Z",
+    "service": "auth",
+    "level": "INFO",
+    "status": 200,
+    "userId": "u_alice",
+    "latencyMs": 90,
+    "message": "Token refreshed"
+  },
+  {
+    "id": "evt-208",
+    "timestamp": "2027-01-12T09:07:49Z",
+    "service": "storage",
+    "level": "WARN",
+    "status": 200,
+    "userId": "u_eli",
+    "latencyMs": 1150,
+    "message": "Slow read detected"
+  }
+]

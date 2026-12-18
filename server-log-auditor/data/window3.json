@@ -1,0 +1,62 @@
+[
+  {
+    "id": "evt-301",
+    "timestamp": "2027-01-12T10:00:05Z",
+    "service": "billing",
+    "level": "INFO",
+    "status": 200,
+    "userId": "u_bob",
+    "latencyMs": 180,
+    "message": "Payment succeeded"
+  },
+  {
+    "id": "evt-302",
+    "timestamp": "2027-01-12T10:01:22Z",
+    "service": "storage",
+    "level": "ERROR",
+    "status": 500,
+    "userId": "u_fay",
+    "latencyMs": 1410,
+    "message": "Disk write timeout"
+  },
+  {
+    "id": "evt-303",
+    "timestamp": "2027-01-12T10:02:15Z",
+    "service": "auth",
+    "level": "ERROR",
+    "status": 502,
+    "userId": "u_hank",
+    "latencyMs": 1000,
+    "message": "SSO callback error"
+  },
+  {
+    "id": "evt-304",
+    "timestamp": "2027-01-12T10:03:40Z",
+    "service": "search",
+    "level": "INFO",
+    "status": 200,
+    "userId": "u_gina",
+    "latencyMs": 130,
+    "message": "Search query completed"
+  },
+  {
+    "id": "evt-305",
+    "timestamp": "2027-01-12T10:04:19Z",
+    "service": "storage",
+    "level": "ERROR",
+    "status": 403,
+    "userId": "u_fay",
+    "latencyMs": 220,
+    "message": "Permission denied"
+  },
+  {
+    "id": "evt-306",
+    "timestamp": "2027-01-12T10:05:00Z",
+    "service": "auth",
+    "level": "INFO",
+    "status": 200,
+    "userId": "ops_bot",
+    "latencyMs": 55,
+    "message": "Health check OK"
+  }
+]

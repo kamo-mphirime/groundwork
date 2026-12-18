@@ -1,0 +1,17 @@
+Assignment 1 Summary: Server Log & Access Audit Engine
+======================================================
+
+Name:
+Date Completed:
+Approximate Hours Spent:
+
+1. Which JavaScript concept felt the most different from Python in this assignment?
+
+
+2. Which function took the most debugging, and how did you reason through the failure?
+
+
+3. What edge case did you test in test/test.js that you think is most valuable?
+
+
+4. Anything you want reviewed or explained before moving on to Assignment 2 (Recursion & Trees)?

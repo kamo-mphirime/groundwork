@@ -1,0 +1,38 @@
+========================================
+SERVER LOG & ACCESS AUDIT REPORT
+========================================
+Window 1: data/window1.json
+  Total Events:       10
+  Error Events:       6
+  Slow Error Events:  4
+  Impacted Customers: u_bob, u_cara, u_dan
+  Events by Service:
+  - auth: 3
+  - billing: 3
+  - search: 2
+  - storage: 2
+  Events by Level:
+  - ERROR: 5
+  - INFO: 3
+  - WARN: 2
+----------------------------------------
+Window 2: data/window2.json
+  Total Events:       8
+  Error Events:       4
+  Slow Error Events:  3
+  Impacted Customers: u_bob, u_fay, u_gina
+  Events by Service:
+  - auth: 2
+  - billing: 2
+  - search: 2
+  - storage: 2
+  Events by Level:
+  - ERROR: 3
+  - INFO: 3
+  - WARN: 2
+----------------------------------------
+Incident Window Comparison (Customers Only)
+  Recurring Impacted: u_bob
+  Resolved Customers: u_cara, u_dan
+  Newly Impacted:     u_fay, u_gina
+========================================

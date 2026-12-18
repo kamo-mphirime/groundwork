@@ -1,0 +1,12 @@
+{
+  "name": "cs180-prep-assignment1-log-audit",
+  "version": "1.0.0",
+  "description": "Assignment 1: Server Log & Access Audit Engine (NU COMP_SCI 180 Prep)",
+  "type": "module",
+  "scripts": {
+    "check": "node node_check.js",
+    "test": "node --test",
+    "audit1": "node cli.js data/window1.json data/window2.json data/admins.json",
+    "audit2": "node cli.js data/window2.json data/window3.json data/admins.json"
+  }
+}
